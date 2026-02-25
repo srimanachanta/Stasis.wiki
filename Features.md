@@ -1,4 +1,3 @@
-<html><head></head><body><h1>Features</h1>
 <ul>
 <li><a href="#charge-limit">Charge Limit</a></li>
 <li><a href="#automatic-discharge">Automatic Discharge</a></li>
