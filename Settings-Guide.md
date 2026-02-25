@@ -1,5 +1,3 @@
-# Settings Guide
-
 Open Settings from the menu bar dropdown (⌘,) or by clicking "Settings" in the menu.
 
 <!-- Screenshot: Settings window overview -->
