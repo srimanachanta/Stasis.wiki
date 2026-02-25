@@ -1,4 +1,3 @@
-<html><head></head><body><html><head></head><body><h1>How It Works</h1>
 <p>Stasis uses a three-process architecture to separate what needs elevated privileges from what doesn't.</p>
 
 Component | Privilege | Role
