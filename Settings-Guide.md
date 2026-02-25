@@ -1,7 +1,6 @@
 Open Settings from the menu bar dropdown (⌘,) or by clicking "Settings" in the menu.
 
-<!-- Screenshot: Settings window overview -->
-![Settings Window](images/SettingsView.png)
+<img width="800" alt="Settings Window" src="images/SettingsViewGeneralTab.png" />
 
 ## General
 

@@ -4,7 +4,7 @@
 
 Stasis gives you real-time insight into your MacBook's power system and lets you control charging behavior directly, without relying on macOS's opaque "Optimized Battery Charging."
 
-![Stasis Menu Bar](https://github.com/srimanachanta/Stasis/blob/a6752f64bfaba79e47004365e8e2cb3c4b91e2a9/Media/FullApp.jpg)
+<img width="800" alt="Stasis Menu Bar" src="images/FullApp.jpg" />
 
 ## Requirements
 
