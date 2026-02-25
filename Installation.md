@@ -10,7 +10,7 @@ brew install --cask --no-quarantine srimanachanta/tap/stasis
 
 ## Direct Download
 
-1. Download the latest `.dmg` from [[GitHub Releases](https://github.com/srimanachanta/Stasis/releases)](https://github.com/srimanachanta/Stasis/releases).
+1. Download the latest `.dmg` from [GitHub Releases](https://github.com/srimanachanta/Stasis/releases).
 2. Open the `.dmg` and drag Stasis into your `/Applications` folder.
 3. Open Terminal and remove the Apple quarantine restriction:
    ```bash
