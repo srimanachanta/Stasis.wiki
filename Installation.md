@@ -1,5 +1,3 @@
-# Installation
-
 Stasis is an unsigned application, so macOS requires you to explicitly authorize it before it can be opened.
 
 ## Homebrew (Recommended)
