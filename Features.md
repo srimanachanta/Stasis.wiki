@@ -25,7 +25,7 @@ There's no single perfect number, but research consistently shows that keeping l
 
 Your MacBook is at 65% and plugged in. You set the charge limit to 80%. Stasis lets the battery charge normally until it hits 80%, then pauses charging. Your MacBook continues running on adapter power alone.
 
-<img width="800" alt="Charge Limit Setting" src="images/SettingsViewChargingtab.png" />
+<img width="800" alt="Charge Limit Setting" src="images/SettingsViewChargingTab.png" />
 
 ---
 
